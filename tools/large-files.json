@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "partSizeBytes": 1500000000,
+  "files": [
+    {
+      "path": "ARRATI/아라아띠_백업자료/03_포트폴리오_원본영상/포트폴리오 영상.zip",
+      "size": 3475612845,
+      "sha256": "1f66acf5c19a154045af43b423f44e6d1022a7f86ba09bf4061d450b6cbbde99",
+      "parts": [
+        {
+          "path": "ARRATI/아라아띠_백업자료/03_포트폴리오_원본영상/포트폴리오 영상.zip.part001",
+          "size": 1500000000,
+          "sha256": "861adf0abafa4de859c9ade05e97b1bc2fc22d4a66735ddee9d468ab40642ecb"
+        },
+        {
+          "path": "ARRATI/아라아띠_백업자료/03_포트폴리오_원본영상/포트폴리오 영상.zip.part002",
+          "size": 1500000000,
+          "sha256": "0aeb3d34d2ee82aaae94f12502b5362cbb02b58c9d04da1ab9ed973d6e66692a"
+        },
+        {
+          "path": "ARRATI/아라아띠_백업자료/03_포트폴리오_원본영상/포트폴리오 영상.zip.part003",
+          "size": 475612845,
+          "sha256": "f602d282a775a1e583bb068c9b87cafdabe9d1ea19ee3adf5163a8f570176deb"
+        }
+      ]
+    },
+    {
+      "path": "ARRATI/아라아띠_백업자료/03_포트폴리오_원본영상/포트폴리오 영상/아라아띠 화면녹화(컨트롤러).mp4",
+      "size": 2136575102,
+      "sha256": "e79bdfcaeb8acdb2991efeef54b7014e8cff064c3b397a63e0e54b54803c6372",
+      "parts": [
+        {
+          "path": "ARRATI/아라아띠_백업자료/03_포트폴리오_원본영상/포트폴리오 영상/아라아띠 화면녹화(컨트롤러).mp4.part001",
+          "size": 1500000000,
+          "sha256": "f62f08891d0e2914c4112214987e4d5db5fe0bfa6aee254f36b6582ea7999f94"
+        },
+        {
+          "path": "ARRATI/아라아띠_백업자료/03_포트폴리오_원본영상/포트폴리오 영상/아라아띠 화면녹화(컨트롤러).mp4.part002",
+          "size": 636575102,
+          "sha256": "e6d2eb382b0234d2a31824bfdfd4793d23c9cb815003d5b2cfa11a2169ce410c"
+        }
+      ]
+    }
+  ]
+}

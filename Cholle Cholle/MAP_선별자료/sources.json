@@ -1,0 +1,45 @@
+{
+  "prepared_on": "2026-11-27",
+  "files": [
+    {
+      "file": "01_jetson_library_v3.png",
+      "source": "C:\\Users\\SSAFY\\Desktop\\jae\\CholleCholle\\portfolio\\assets\\images\\02-slam\\jetson-library-v3.png",
+      "sha256": "277a8858410feb2e56a669fbb0c266c88ae2adf4258349926ad16b1b0d49602e"
+    },
+    {
+      "file": "02_laptop_library_map.png",
+      "source": "C:\\Users\\SSAFY\\Desktop\\jae\\CholleCholle\\portfolio\\assets\\images\\02-slam\\laptop-library-map.png",
+      "sha256": "9ec4369caec60d08ef3ca69c6b8f2fb79c9e031dffc57deedf3791a8ce114319"
+    },
+    {
+      "file": "03_rviz_map.png",
+      "source": "C:\\Users\\SSAFY\\Desktop\\jae\\CholleCholle\\portfolio\\assets\\images\\02-slam\\rviz-map.png",
+      "sha256": "bc1e9e2ed70a413190daf392c00f4acdf02de3e74a40696a2fb1da283a81008f"
+    },
+    {
+      "file": "04_web_zone_map.png",
+      "source": "C:\\Users\\SSAFY\\Desktop\\jae\\CholleCholle\\frontend\\src\\assets\\map.png",
+      "sha256": "ea7ed8eaa937efd87dd0aeafcc8be4e9e7cea8b5b94ecf36bd81ac8b9438152b"
+    },
+    {
+      "file": "originals/jetson-final/library_v3.pgm",
+      "source": "C:\\Users\\SSAFY\\Desktop\\jae\\CholleCholle\\maps\\library_v3.pgm",
+      "sha256": "f669635557eb9b69cc4423031568db575cfa39193bd977ff1b61da253deaf1b0"
+    },
+    {
+      "file": "originals/jetson-final/library_v3.yaml",
+      "source": "C:\\Users\\SSAFY\\Desktop\\jae\\CholleCholle\\maps\\library_v3.yaml",
+      "sha256": "f551255d843b13910cf0229778df99eeeaa77ff4d4a4b7ed0b56bd23e00fe347"
+    },
+    {
+      "file": "originals/laptop/library_map.pgm",
+      "source": "C:\\Users\\SSAFY\\Desktop\\jae\\CholleCholle\\portfolio\\assets\\laptop-maps\\library_map.pgm",
+      "sha256": "a8d2ec9b80783b061090e924b2a3a007f57cc56a1c4e4cc8fce95db5721bc67f"
+    },
+    {
+      "file": "originals/laptop/library_map.yaml",
+      "source": "C:\\Users\\SSAFY\\Desktop\\jae\\CholleCholle\\portfolio\\assets\\laptop-maps\\library_map.yaml",
+      "sha256": "81612a5b1eae1c16f827b721fa150294d5ab9e853b8c747c7f274e821d7224d6"
+    }
+  ]
+}

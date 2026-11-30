@@ -1,0 +1,101 @@
+{
+  "prepared_on": "2026-11-26",
+  "source_deck_sha256": "9a8656a06cbaa579a9fdc8a4cc57bc86a5ebab986ada1dcdb7c3c14e7ebfb2ee",
+  "images": [
+    {
+      "file": "01-project/system-architecture.png",
+      "source": "portfolio/assets/C101_쫄래쫄래 서비스_260810_찐최종.pptx::ppt/media/image30.png",
+      "operation": "byte-for-byte extraction",
+      "width": 2537,
+      "height": 1844,
+      "frames": 1,
+      "source_sha256": "c4e12ff6c6a26582bd268fa9eb67074e0ac7596230865c276a658800b0a485be",
+      "output_sha256": "c4e12ff6c6a26582bd268fa9eb67074e0ac7596230865c276a658800b0a485be",
+      "caption": "팀 전체 시스템 구조",
+      "slides": [
+        46
+      ]
+    },
+    {
+      "file": "01-project/project-mascot.png",
+      "source": "portfolio/assets/C101_쫄래쫄래 서비스_260810_찐최종.pptx::ppt/media/image2.png",
+      "operation": "byte-for-byte extraction",
+      "width": 1536,
+      "height": 1024,
+      "frames": 1,
+      "source_sha256": "1765f7c70b7017163d5718a6221af5da6d39e68bce87c54b8c2c200b9638c855",
+      "output_sha256": "1765f7c70b7017163d5718a6221af5da6d39e68bce87c54b8c2c200b9638c855",
+      "caption": "프로젝트 소개용 캐릭터",
+      "slides": [
+        1
+      ]
+    },
+    {
+      "file": "02-slam/rviz-map.png",
+      "source": "portfolio/assets/C101_쫄래쫄래 서비스_260810_찐최종.pptx::ppt/media/image26.png",
+      "operation": "byte-for-byte extraction",
+      "width": 2732,
+      "height": 1799,
+      "frames": 1,
+      "source_sha256": "bc1e9e2ed70a413190daf392c00f4acdf02de3e74a40696a2fb1da283a81008f",
+      "output_sha256": "bc1e9e2ed70a413190daf392c00f4acdf02de3e74a40696a2fb1da283a81008f",
+      "caption": "발표자료의 RViz 지도 화면",
+      "slides": [
+        34
+      ]
+    },
+    {
+      "file": "03-reference/slam-illustration.gif",
+      "source": "portfolio/assets/C101_쫄래쫄래 서비스_260810_찐최종.pptx::ppt/media/image25.gif",
+      "operation": "byte-for-byte extraction",
+      "width": 520,
+      "height": 293,
+      "frames": 90,
+      "source_sha256": "600d0f04441db047ab195880e2a7e6f0a6b0dcb054b646c8bcf8026f6c3357f5",
+      "output_sha256": "600d0f04441db047ab195880e2a7e6f0a6b0dcb054b646c8bcf8026f6c3357f5",
+      "caption": "SLAM 설명용 참고 GIF; 외부 자막과 워터마크가 있어 프로젝트 시연 증빙에서 제외",
+      "slides": [
+        34
+      ]
+    },
+    {
+      "file": "02-slam/lidar-product.png",
+      "source": "portfolio/assets/C101_쫄래쫄래 서비스_260810_찐최종.pptx::ppt/media/image20.png",
+      "operation": "byte-for-byte extraction",
+      "width": 900,
+      "height": 900,
+      "frames": 1,
+      "source_sha256": "e40d6410c1ffc038daf569cc4c9ec1a2aca3e972b32440ae0a7cd5490319910c",
+      "output_sha256": "e40d6410c1ffc038daf569cc4c9ec1a2aca3e972b32440ae0a7cd5490319910c",
+      "caption": "LiDAR 제품 설명용 이미지",
+      "slides": [
+        23,
+        24,
+        34
+      ]
+    },
+    {
+      "file": "02-slam/laptop-library-map.png",
+      "source": "portfolio/assets/laptop-maps/library_map.pgm",
+      "operation": "PGM to PNG; identical pixel values and dimensions",
+      "width": 289,
+      "height": 207,
+      "frames": 1,
+      "source_sha256": "a8d2ec9b80783b061090e924b2a3a007f57cc56a1c4e4cc8fce95db5721bc67f",
+      "output_sha256": "9ec4369caec60d08ef3ca69c6b8f2fb79c9e031dffc57deedf3791a8ce114319",
+      "caption": "노트북 지도 보존본"
+    },
+    {
+      "file": "02-slam/jetson-library-v3.png",
+      "source": "maps/library_v3.pgm",
+      "operation": "PGM to PNG; identical pixel values and dimensions",
+      "width": 246,
+      "height": 212,
+      "frames": 1,
+      "source_sha256": "f669635557eb9b69cc4423031568db575cfa39193bd977ff1b61da253deaf1b0",
+      "output_sha256": "277a8858410feb2e56a669fbb0c266c88ae2adf4258349926ad16b1b0d49602e",
+      "caption": "Jetson 최종 사용 지도 보존본"
+    }
+  ],
+  "preview": "selected-preview.jpg is an index thumbnail, not an original evidence image"
+}
