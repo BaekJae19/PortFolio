@@ -182,7 +182,6 @@ function initActiveNav() {
     identity: "identity",
     projects: "projects",
     "all-blue": "all-blue",
-    "all-blue-cad": "all-blue",
     "all-blue-detail": "all-blue",
     arrati: "arrati",
     "arrati-detail": "arrati",

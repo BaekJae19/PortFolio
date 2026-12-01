@@ -2,7 +2,7 @@
 
 개인 포트폴리오와 프로젝트 자료를 모은 저장소입니다.
 
-- `portfolio/`: 포트폴리오 웹페이지와 PDF
+- `portfolio/`: 포트폴리오 웹페이지(`index.html`), 제출용 세로(A4)·발표용 가로(16:9) PDF 10쪽, 작업·대화 정리([WORKLOG.md](portfolio/WORKLOG.md))
 - `ALL BLUE/`: ALL BLUE 프로젝트 자료
 - `ARRATI/`: 아라아띠 프로젝트 자료
 - `Cholle Cholle/`: 쫄래쫄래 프로젝트 자료
