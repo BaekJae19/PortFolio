@@ -96,6 +96,6 @@
 
 ## 5. 추후 업데이트 TODO
 
-- [ ] **증명사진 반영**: `portfolio/assets/profile.jpg` (3:4 비율) 파일 추가 후 PDF 2종 재생성
+- [x] **증명사진 반영**: `portfolio/assets/profile.jpg` (320×411) 반영 및 PDF 2종 재생성 완료 (2026-12-02)
 - [ ] **ALL BLUE 시연 영상 URL 연결**: 유튜브/드라이브 링크 확보 시 4쪽 `CODE · DEMO` 배지 URL 교체 후 PDF 재생성
 - [ ] **(선택) React 버전 전환 / GitHub Pages 배포**: 필요 시 현재 10장 구조를 기반으로 React 컴포넌트화 및 웹 배포 진행
